@@ -1,0 +1,25 @@
+*{
+  margin: 0;
+  width: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #fff;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+body{
+  background-color: #111;
+}
+.parent{
+  display: block;
+  flex-wrap: wrap;
+}
+.card{
+  width: 300px;
+  border:1px solid white;
+  padding: 20px;
+}
